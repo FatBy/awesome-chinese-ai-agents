@@ -540,6 +540,10 @@ ollama run qwen  # 运行通义千问模型
   - 交互式学习
   - 涵盖 Transformers 库
 
+- **[MCPX Windows 中文教程与验收 SOP](https://github.com/7yedeng/mcpx-web-local-guide)** - 面向网页 AI 操作 Windows 的第三方中文实践指南，涵盖最小权限和隔离验收。
+  - 安装与接入说明、演示目录读写回读及常见排错；区分原生 MCPX 与作者自用增强。
+  - 作者与 AI 共同整理，核对范围截至 2026-11-18，并列出尚未完成的端到端验收。
+
 ### 视频教程
 
 - **B站搜索关键词**: "AI Agent 教程", "LangChain 实战", "大模型应用开发"
