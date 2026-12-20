@@ -152,6 +152,7 @@ ollama run qwen  # 运行通义千问模型
   - 完整的中文支持
   - 本地知识库问答
   - 支持多种中文 LLM
+- **[ReMynd](https://remyndai.com)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### 中文原生 LLM 与工具
 
